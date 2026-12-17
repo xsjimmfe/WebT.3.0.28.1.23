@@ -1,0 +1,23 @@
+html {
+    background-image: url(images/bg_page.png);
+}
+h1 {
+    font-size: 3.3em;
+    text-align: center;
+}
+h2 {
+    font-family: "Comic Relief", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    color: rgb(10,70,10);
+    background-image: url(images/tractor.png);
+    background-repeat: no-repeat;
+    padding-left: 55px;
+}
+p {
+    font-size: 1.25em;
+    color: #616161;
+    line-height: 150%;
+    margin: 10px;
+    margin-left: 60px;
+}
